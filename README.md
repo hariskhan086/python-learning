@@ -269,3 +269,14 @@ A beginner-friendly word guessing game where the player guesses one letter at a 
 
 **Practice file:** `daily-practice/day-17-variable-scope.py`
 
+### Day 18 — Python Nested Lists
+
+**Topics covered:**
+- Creating nested lists
+- Accessing elements using multiple indexes
+- Updating elements inside nested lists
+- Using nested for loops
+- Storing student information in nested lists
+
+**Practice file:** `daily-practice/day-18-nested-lists.py`
+
