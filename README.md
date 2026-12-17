@@ -280,3 +280,14 @@ A beginner-friendly word guessing game where the player guesses one letter at a 
 
 **Practice file:** `daily-practice/day-18-nested-lists.py`
 
+
+## Day 19 – Python Exception Handling
+
+- Learned try and except.
+- Handled ValueError.
+- Handled ZeroDivisionError.
+- Handled IndexError and KeyError.
+- Learned else and finally.
+- Practised error handling with a calculator.
+- Completed five practice exercises.
+
